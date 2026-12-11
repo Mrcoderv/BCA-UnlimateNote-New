@@ -95,7 +95,7 @@ The BCA program spans **eight semesters / 4 years**, covering technical, analyti
 | CMP 404 | Mobile Application Development | 3 |
 | ECO 311 | Applied Economics | 3 |
 | INT 461 | Internship | 3 |
-| N/A     | Elective II | 3 |
+| N/A     | [Artificial Intelligence (Elective II)](./7th%20sem/AI) | 3 |
 
 ### ☁️ Eighth Semester
 
